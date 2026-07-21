@@ -1,0 +1,24 @@
+---
+title: "workshop1"
+output: html_document
+date: "2026-07-21"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## WORKSHOP 1
+
+# Workshop overview: 
+  In this module, we are establishing a professional foundation in data science through development of fundamental scientific programming skills. These skills will allow us to analyze data rigorously and reproducibly through use of programmatic workflows rather than manual spreadsheet manipulation. 
+
+# Workshop components include:
+  Navigating the RStudio ecosystem and basic syntax
+  
+  Data types and variables through a marine lens
+  
+  The golden rules of file management: R Projects and   directories
+  
+  Literate programming with quarto and sourcing scripts
+
