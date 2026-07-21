@@ -2,6 +2,23 @@
 title: "workshop3"
 output: html_document
 date: "2026-07-21"
+
+format:
+  html:
+    embed-resources: true
+    self-contained-math: true
+    toc: true
+    toc-location: left
+    page-layout: full
+    code-fold: false
+    code-tools: true
+    smooth-scroll: true
+    theme: cosmo
+
+execute:
+  echo: true
+  warning: false
+  message: false
 ---
 
 ```{r setup, include=FALSE}
