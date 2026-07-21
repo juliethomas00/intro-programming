@@ -28,8 +28,8 @@ Custom functions and course milestones
 # write what you want to do with comment out, then press enter, wait for it to appear and then tab
 
 # load tidyverse and palmerpenguins libraries
-install.packages("tidyverse")
-install.packages("palmerpenguins")
+#install.packages("tidyverse")
+#install.packages("palmerpenguins")
 library(tidyverse)
 library(palmerpenguins)
 
@@ -84,8 +84,8 @@ ggplot(data = penguins) +
 
 #install.packages("ellmer")
 #install.packages("chattr")
-library(ellmer)
-library(chattr)
+#library(ellmer)
+#library(chattr)
 
 # to power conversational engine, must connect it to a Large Language Model (LLM) - Google Gemini, OpenAI's ChatGPT, or Anthropic's Claude; requires Application Programming Interface (API) key
 

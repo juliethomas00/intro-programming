@@ -11,7 +11,7 @@ knitr::opts_chunk$set(echo = TRUE)
 ## WORKSHOP 3
 
 # Workshop overview: 
-In this module, we are learning how to make our data analysis transparent and reproducible while maintaining up-to-date versions of our work as it progresses. We are formalizing our ability to build rigorous programmed workflows, backing-up our code and implementing version control. 
+In this workshop, we are learning how to make our data analysis transparent and reproducible while maintaining up-to-date versions of our work as it progresses. We are formalizing our ability to build rigorous programmed workflows, backing-up our code and implementing version control. 
 
 # Workshop components include:
 Introduction to automated version control
