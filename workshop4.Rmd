@@ -1,0 +1,24 @@
+---
+title: "workshop4"
+output: html_document
+date: "2026-07-21"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## WORKSHOP 4
+
+# Workshop overview: 
+In this workshop, we are exploring tools that automate lengthy workflows, handle complex data-driven decisions and leverage cutting-edge tools to accelerate programming. We are learning how to use GitHub Copilot and chattr package for a modern AI-assisted workspace. 
+
+# Workshop components include:
+Building coding co-pilots
+
+Conditional logic: making code decide
+
+Automation: iterating efficiently
+
+Custom functions and course milestones
+
